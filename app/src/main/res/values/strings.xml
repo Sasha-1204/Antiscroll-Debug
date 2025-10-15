@@ -1,0 +1,4 @@
+<resources>
+    <string name="app_name">Antiscroll</string>
+    <string name="accessibility_service_description">Ce service est nécessaire pour détecter les événements de défilement (scroll) dans les applications et activer le blocage lorsque la limite de temps est atteinte.</string>
+</resources>

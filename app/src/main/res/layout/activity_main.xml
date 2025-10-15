@@ -1,0 +1,51 @@
+<?xml version="1.0" encoding="utf-8"?>
+<LinearLayout xmlns:android="http://schemas.android.com/apk/res/android"
+    xmlns:tools="http://schemas.android.com/tools"
+    android:layout_width="match_parent"
+    android:layout_height="match_parent"
+    android:orientation="vertical"
+    android:gravity="center"
+    android:padding="32dp"
+    tools:context=".MainActivity">
+
+    <TextView
+        android:layout_width="wrap_content"
+        android:layout_height="wrap_content"
+        android:text="Mon Appli Anti-Scroll"
+        android:textSize="24sp"
+        android:textStyle="bold"
+        android:paddingBottom="40dp"/>
+
+    <TextView
+        android:id="@+id/usageTextView"
+        android:layout_width="wrap_content"
+        android:layout_height="wrap_content"
+        android:textSize="18sp"
+        android:textAlignment="center"
+        android:paddingBottom="24dp"
+        android:text="Vérification des permissions..." />
+
+    <Button
+        android:id="@+id/grantPermissionButton"
+        android:layout_width="wrap_content"
+        android:layout_height="wrap_content"
+        android:text="1. Accorder les Statistiques d'Utilisation"
+        android:visibility="gone"
+        android:layout_marginBottom="16dp"/>
+
+    <Button
+        android:id="@+id/grantAccessibilityButton"
+        android:layout_width="wrap_content"
+        android:layout_height="wrap_content"
+        android:text="2. Activer le Service d'Accessibilité (Blocage)"
+        android:visibility="gone"
+        android:layout_marginBottom="16dp"/>
+
+    <Button
+        android:id="@+id/grantOverlayButton"
+        android:layout_width="wrap_content"
+        android:layout_height="wrap_content"
+        android:text="3. Accorder la Permission Pop-up (Overlay)"
+        android:visibility="gone" />
+
+</LinearLayout>
